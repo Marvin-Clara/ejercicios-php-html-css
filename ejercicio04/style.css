@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: skyblue;
+  padding-top: 50px;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 16px;
+  margin: 5px;
+}
+
+.par {
+  color: black;
+  font-weight: bold;
+}
+
+.impar {
+  color: red;
+  font-weight: bold;
+}

@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: skyblue;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: black;
+}
+
+form {
+  background-color: yellowgreen;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 0 12px purple;
+}
+
+input[type="number"] {
+  padding: 8px;
+  width: 220px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 25px;
+  background-color: brown;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: salmon;
+}
+
+.resultado {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.paga {
+  font-size: 22px;
+  font-weight: bold;
+  color: red;
+}
+  

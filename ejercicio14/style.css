@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: skyblue;
+  padding: 50px;
+  text-align: center;
+}
+
+h1 {
+  color: black;
+  font-size: 36px;
+}
+
+.resultado {
+  margin-top: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  color: red;
+}
